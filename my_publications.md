@@ -8,6 +8,13 @@ The articles are sorted in reverse-chronological order based on their first appe
 
 <ol reversed>
 
+<li>
+  Singularities of complex analytic Fano fibrations. <br>
+  <a href="https://mathjiajia.github.io/">Jia Jia</a> and Santai Qu <br>
+  Working draft (overleaf history available upon request, which dates back to January 2026). We are continuing to revise the manuscript and will post the final version on arXiv soon.  
+  <a href="/files/2026fanofibration.pdf">[PDF]</a>
+</li>
+
 <li> 
    Stein degree on birational log Calabi-Yau fibrations. <br>
    <a href="https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=Jiang%2C+Xintong&terms-0-field=author&terms-1-operator=AND&terms-1-term=math.AG&terms-1-field=all&classification-include_cross_list=include&date-filter_by=all_dates&date-date_type=submitted_date&abstracts=show&size=50&order=-announced_date_first">Xintong Jiang</a> and Santai Qu <br>  
