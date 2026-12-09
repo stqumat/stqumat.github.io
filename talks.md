@@ -4,10 +4,11 @@ title: ""
 
 Upcoming event:
 ------
-* [Contemporary Algebraic Geometry — International Workshop in Guangzhou 2026](https://sysugagp.github.io/CAG26/#home), Sun Yat-sen University, Dec/01/2026-Dec/05/2026  
+ 
 
 Invited talks:
 ------
+* [Contemporary Algebraic Geometry — International Workshop in Guangzhou 2026](https://sysugagp.github.io/CAG26/#home), Sun Yat-sen University, Dec/01/2026-Dec/05/2026 
 * YMSC-BIMSA Junior Geometry Research Seminar, Tsinghua University, Nov/06/2026  
 * [Algebraic Geometry Talk](https://sci.cqu.edu.cn/info/1290/8602.htm), Chongqing University, Dec/01/2025
 * [Algebraic Geometry Talk](https://tianyuan.xmu.edu.cn/cn/letures/3925.html), Xiamen University, Nov/26/2025
